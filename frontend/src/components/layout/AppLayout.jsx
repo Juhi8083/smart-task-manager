@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { Outlet, NavLink, useNavigate } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 import {
-  RiDashboardLine, RiKanbanView2, RiTeamLine, RiLogoutBoxRLine,
+  RiDashboardLine, RiLayoutColumnLine, RiTeamLine, RiLogoutBoxRLine,
   RiMenuLine, RiCloseLine, RiMoonLine, RiSunLine, RiShieldUserLine
 } from 'react-icons/ri';
 import { useAuth } from '../../context/AuthContext';
@@ -11,7 +11,7 @@ import { getInitials } from '../../utils/helpers';
 
 const NAV_ITEMS = [
   { to: '/dashboard', icon: RiDashboardLine, label: 'Dashboard' },
-  { to: '/kanban', icon: RiKanbanView2, label: 'Kanban Board' },
+  { to: '/kanban', icon: RiLayoutColumnLine, label: 'Kanban Board' },
   { to: '/team', icon: RiTeamLine, label: 'Team' }
 ];
 
@@ -50,7 +50,7 @@ export default function AppLayout() {
         <div className="p-6 border-b border-white/10">
           <div className="flex items-center gap-3">
             <div className="w-9 h-9 rounded-xl bg-gradient-to-br from-brand-500 to-purple-600 flex items-center justify-center shadow-glow">
-              <RiKanbanView2 className="text-white text-lg" />
+              <RiLayoutColumnLine className="text-white text-lg" />
             </div>
             <div>
               <h1 className={`font-bold text-sm leading-tight ${dark ? 'text-white' : 'text-gray-800'}`} style={{ fontFamily: 'Clash Display, Plus Jakarta Sans, sans-serif' }}>
