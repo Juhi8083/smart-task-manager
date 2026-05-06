@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { motion } from 'framer-motion';
-import { RiEyeLine, RiEyeOffLine, RiKanbanView2 } from 'react-icons/ri';
+import { RiEyeLine, RiEyeOffLine, RiLayoutColumnLine } from 'react-icons/ri';
 import { useAuth } from '../context/AuthContext';
 import { useTheme } from '../context/ThemeContext';
 import toast from 'react-hot-toast';
@@ -40,7 +40,7 @@ export default function LoginPage() {
 
           <motion.div initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.2 }} className="text-center relative z-10">
             <div className="w-20 h-20 rounded-2xl bg-white/10 border border-white/20 flex items-center justify-center mx-auto mb-6 backdrop-blur">
-              <RiKanbanView2 className="text-white text-4xl" />
+              <RiLayoutColumnLine className="text-white text-4xl" />
             </div>
             <h2 className="text-4xl font-bold text-white mb-4" style={{ fontFamily: 'Clash Display, sans-serif' }}>
               Smart Task<br />Manager
